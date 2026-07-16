@@ -1,0 +1,48 @@
+body{
+    background-color: black;
+    padding-top: 130px;
+}
+
+.Header1 {
+    color: white;
+    text-align: center;
+    border: 5px solid yellow;
+    border-radius: 30px;
+    padding-bottom: 30px;
+}
+
+.Header2{
+    color: white;
+    text-align: center;
+    border: 5px solid yellow;
+    border-radius: 30px;
+    padding-top: 30px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.Header3{
+    color:cornflowerblue;
+    text-align: center;
+    border: 5px solid yellow;
+    border-radius: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    color: darkgray;
+    text-shadow: 3px;
+    text-align: center;
+    border: 2px solid red;
+    border-radius: 2px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 6px;
+    font-family: 'Times New Roman', Times, serif;
+    float:left;
+    margin-top: 20px;
+}
